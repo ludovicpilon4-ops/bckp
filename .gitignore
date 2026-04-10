@@ -1,0 +1,14 @@
+# Fichiers Python temporaires
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Logs et rapports générés
+*.log
+logs/
+test_report.json
+
+# Dossiers locaux de l'éditeur
+.vscode/
+.DS_Store
